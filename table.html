@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Reservation</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color:hsl(147, 33%, 59%);
+        }
+
+        h1{
+            text-align: center;
+            color: rgb(255, 255, 255);
+             background-color: rgb(216, 92, 92);
+             font-size: 50px;
+             font-family: 'Times New Roman', Times, serif;
+        }
+
+        form{
+            width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid gray;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Table Reservation</h1>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter your phone number">
+
+        <label>Reservation Date:</label>
+        <input type="date">
+
+        <label>Reservation Time:</label>
+        <input type="time">
+
+        <label>Number of Guests:</label>
+        <select>
+            <option>1 Person</option>
+            <option>2 People</option>
+            <option>3 People</option>
+            <option>4 People</option>
+            <option>5+ People</option>
+        </select>
+
+        <input type="submit" value="Reserve Table"
+               style="background-color:orange; color:white; border:none;">
+    </form>
+<a href="./index.html">front page</a>
+</body>
+</html>
